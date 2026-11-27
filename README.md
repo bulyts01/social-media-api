@@ -78,3 +78,6 @@ docker compose up -d
 
 #### Остановка контейнеров Docker без их удаления
 docker compose down
+
+### Запуск тестов
+./mvnw test
